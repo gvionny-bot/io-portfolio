@@ -1,0 +1,92 @@
+.wrap {
+  padding: 130px 8vw 100px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.backLink {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: var(--blue);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.85rem;
+}
+
+.card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.imageWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.imageWrap img {
+  object-fit: cover;
+}
+
+.body {
+  padding: 30px 34px 36px;
+}
+
+.tag {
+  display: inline-block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  background: var(--blue-soft);
+  padding: 4px 12px;
+  border-radius: 6px;
+  color: var(--blue-deep);
+}
+
+.title {
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  margin: 16px 0 14px;
+}
+
+.desc {
+  color: var(--ink-soft);
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.stackRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 26px;
+}
+
+.stackChip {
+  font-size: 0.8rem;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  padding: 5px 12px;
+  border-radius: 100px;
+  background: var(--bg);
+}
+
+.metaRow {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+
+.metaRow div {
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+.metaRow strong {
+  display: block;
+  color: var(--ink);
+  font-family: "Sora", sans-serif;
+  font-size: 0.95rem;
+}
